@@ -1,0 +1,20 @@
+--> poetry add flask
+Using version [39;1m^3.1.3[39;22m for [36mflask[39m
+
+[34mUpdating dependencies[39m
+[2K[34mResolving dependencies...[39m [39;2m(0.0s)[39;22m
+
+[31;1mThe current project's Python requirement (>=3.8.0,<3.9) is not compatible with some of the required packages Python requirement:
+  - flask requires Python >=3.9, so it will not be satisfied for Python >=3.8.0,<3.9
+
+Because no versions of flask match >3.1.3,<4.0.0
+ and flask (3.1.3) requires Python >=3.9, flask is forbidden.
+So, because test-1 depends on flask (^3.1.3), version solving failed.[39;22m
+
+  [34;1m• [39;22m[39;1mCheck your dependencies Python requirement[39;22m: The Python requirement can be specified via the `[39;1mpython[39;22m` or `[39;1mmarkers[39;22m` properties
+    
+    For [39;1mflask[39;22m, a possible solution would be to set the `[39;1mpython[39;22m` property to [33m"[39m[33m<empty>[39m[33m"[39m
+
+    [34mhttps://python-poetry.org/docs/dependency-specification/#python-restricted-dependencies[39m,
+    [34mhttps://python-poetry.org/docs/dependency-specification/#using-environment-markers[39m
+exit status 1
