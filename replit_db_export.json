@@ -1,0 +1,138 @@
+
+{
+    "en": [
+        "Does this work",
+        "New msg",
+        "info",
+        "123",
+        "info"
+    ],
+    "gta_embed": [
+        0,
+        "Cosmic Craft GTA",
+        "https://cdn.discordapp.com/avatars/717476271122153533/8a2a7d6ec0cda0fdfa41c7c23d17aaeb.png?size=128",
+        "",
+        "Donor Prices",
+        "Made from the average of the\nprices sent in by the community",
+        ""
+    ],
+    "gta_name": [
+        "Bazooka",
+        "Healing Staff",
+        "Radiation Rifle",
+        "The Detonator",
+        "Heavy Machine Gun",
+        "MediGun",
+        "Potato Launcher",
+        "RailGun",
+        "JetPack",
+        "Needler",
+        "Ender Staff",
+        "Ray Gun",
+        "Pepper Spray",
+        "Minigun",
+        "FlameThrower",
+        "ChainSaw",
+        "Jumper",
+        "Lithium's Disintegrator",
+        "Nixys Relativity Rifle"
+    ],
+    "gta_price": [
+        [
+            "250k",
+            "80k",
+            "150-200k"
+        ],
+        [
+            "1M",
+            "1.5M",
+            "800-900k"
+        ],
+        [
+            "350k",
+            "300k",
+            "350-400k"
+        ],
+        [
+            "450k",
+            "450k",
+            "300-350k"
+        ],
+        [
+            "250k",
+            "90k",
+            "200k"
+        ],
+        [
+            "150k",
+            "40k",
+            "80k"
+        ],
+        [
+            "550k",
+            "500k",
+            "400k"
+        ],
+        [
+            "600k",
+            "600k",
+            "450-500k"
+        ],
+        [
+            "550k",
+            "550k",
+            "500k"
+        ],
+        [
+            "150k",
+            "45k",
+            "50k"
+        ],
+        [
+            "450k",
+            "550k",
+            "400k"
+        ],
+        [
+            "800k",
+            "1.3m",
+            "650-700k"
+        ],
+        [
+            "90k",
+            "50k",
+            "70k"
+        ],
+        [
+            "300k",
+            "150k",
+            "200k"
+        ],
+        [
+            "350k",
+            "300k",
+            "250k"
+        ],
+        [
+            "250k",
+            "120k",
+            "120-150k"
+        ],
+        [
+            "100k",
+            "60k",
+            "100k"
+        ],
+        [
+            "2m",
+            "5m",
+            "N/A"
+        ],
+        [
+            "3m",
+            "15m",
+            "N/A"
+        ]
+    ],
+    "responding": true
+}
